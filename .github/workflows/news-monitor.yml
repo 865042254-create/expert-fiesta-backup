@@ -2,8 +2,8 @@ name: News Monitor Backup
 
 on:
   schedule:
-    # 备份仓库：全天每 8 分钟触发一次（与主仓库 5 分钟、备份2 错峰互补）
-    - cron: '*/8 * * * *'
+    # 备份仓库：全天每 8 分钟触发一次，从 03 分起排（与主仓库 5 分钟、备份2 错峰互补）
+    - cron: '3,11,19,27,35,43,51,59 * * * *'
   workflow_dispatch:  # 允许在 GitHub 网页手动点击运行，方便测试
 
 permissions:
